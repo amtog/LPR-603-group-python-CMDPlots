@@ -7,7 +7,7 @@ dwarfs = pd.read_csv('dwarf_data.txt', sep=r'\s+')
 names = ['number', 'objtag', 'objcount', 'identifier', 'typ', 'RA', 'Dec', 'Mag_g', 'Mag_i', 'd_mod']
 ulirg = pd.read_csv('ulirg_data.txt', sep=r'\s+', comment='#', header=None, names=names)
 spirals = gzoo[gzoo['SPIRAL']==1.0]
-es = gzoo[gzoo['ELLIPTICAL']==1.0] # пiся
+es = gzoo[gzoo['ELLIPTICAL']==1.0] # пiся попа чилеее7
 
 plt.scatter(es['gminusi'],es['absmagi'], color='red', marker='x', alpha=0.1)
 plt.scatter(spirals['gminusi'],spirals['absmagi'], color='cyan', marker='x', alpha = 0.1)
